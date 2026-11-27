@@ -101,7 +101,7 @@ const [simulateError, setSimulateError] = useState(() => isSimulateSaveError())
           />
         </label>
 
-        <button data-testid="create-task" type="submit">
+        <button className="btn btn-create" data-testid="create-task" type="submit">
           Skapa uppgift
         </button>
       </form>
@@ -113,22 +113,26 @@ const [simulateError, setSimulateError] = useState(() => isSimulateSaveError())
         {tasks.map((task) => (
           <li key={task.id} data-testid="task-item">
             <h3>{task.title}</h3>
-            <p>{task.description}</p>
-            <p data-testid="task-status">{task.status}</p>
-            <button
-            data-testid="complete-task"
-            type="button"
-            onClick={() => handleComplete(task.id)}
-            >
-              Slutför
-            </button>
-            <button
-            data-testid="delete-task"
-            type="button"
-            onClick={() => handleDelete(task.id)}
-            >
-              Ta bort
-            </button>
+            <p className="task-description">{task.description}</p>
+            <p className="task-status" data-testid="task-status">{task.status}</p>
+            <div className="task-actions">
+              <button
+                className="btn btn-complete"
+                data-testid="complete-task"
+                type="button"
+                onClick={() => handleComplete(task.id)}
+              >
+                Slutför
+              </button>
+              <button
+                className="btn btn-delete"
+                data-testid="delete-task"
+                type="button"
+                onClick={() => handleDelete(task.id)}
+              >
+                Ta bort
+              </button>
+            </div>
           </li>
         ))}
       </ul>

@@ -2,6 +2,11 @@
   max-width: 40rem;
   margin: 2rem auto;
   padding: 0 1rem;
+  text-align: left;
+}
+
+.app h1 {
+  text-align: center;
 }
 
 form {
@@ -16,10 +21,38 @@ label {
 }
 
 input,
-textarea,
-button {
+textarea {
   font: inherit;
-  padding: 0.4rem 0.6rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-h);
+  background: #fff7f9;
+}
+
+.btn {
+  font: inherit;
+  font-weight: 500;
+  padding: 0.55rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-create {
+  color: #fff;
+  background: #9a4a5c;
+}
+
+.btn-complete {
+  color: #fff;
+  background: #9a4a5c;
+}
+
+.btn-delete {
+  color: #9a4a5c;
+  background: #fff7f9;
+  border: 1px solid #9a4a5c;
 }
 
 ul {
@@ -31,11 +64,40 @@ ul {
 
 li {
   border: 1px solid var(--border);
-  padding: 1rem;
+  background: #f5cdd6;
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  text-align: center;
+}
+
+li h3 {
+  margin: 0 0 0.35rem;
+}
+
+.task-description {
+  margin: 0 0 0.6rem;
+}
+
+.task-status {
+  display: inline-block;
+  margin: 0 0 0.9rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #fff7f9;
+  color: var(--text-h);
+  font-size: 0.9rem;
+}
+
+.task-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
 }
 
 section {
   border: 1px solid var(--border);
+  background: #f5cdd6;
+  border-radius: 12px;
   padding: 1rem;
   margin-bottom: 2rem;
   text-align: left;
